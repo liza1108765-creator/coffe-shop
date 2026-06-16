@@ -1,0 +1,304 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    margin: 0;
+    font-family: "Merienda", cursive;
+}
+
+a{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.addition-title p a {
+    color: #000000 ;
+
+}
+html,
+body{
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.header{
+    width: 100%;
+    max-width: 100%;
+}
+
+@media (max-width: 768px){
+    .header-top{
+        left: 50%;
+        transform: translateX(-50%);
+        width: 100%;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+}
+.header{
+    width: 100%;
+    height: 640px;
+    background: url("assets/bgs/Main\ bg.jpg") center/cover no-repeat;
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+}
+
+.header-top{
+    position: absolute;
+    top: 52px;
+    left: 150px;
+    display: flex;
+    gap: 40px;
+}
+
+.header-top-icon{
+    position: absolute;
+    top: -20px;
+    left: -35px;
+}
+
+.header-con{
+    color: #ffffff;
+    width: fit-content;
+    text-align: center;
+}
+
+.header-title{
+    font-size: 40px;
+}
+
+.header-des{
+    font-size: 24px;
+    margin: 0 0 20px;
+    font-weight: 00;
+}
+
+.header-button{
+    color: #ffffff;
+    background-color: transparent;
+    border: 1px solid white;
+    padding: 5px 42px;
+    border-radius: 3px;
+    font-family: "Merienda", cursive;
+    cursor: pointer;
+    margin: 0 0 20px;
+}
+
+.about-title{
+    font-weight: 400;
+    font-size: 24px;
+}
+
+.header-icon{
+    margin: 20px 0 37px;
+}
+
+.about-us{
+    padding: 80px 0 101px;
+    text-align: center;
+    max-width: 550px;
+    margin: 0 auto;
+
+}
+
+.about-icon{
+    margin: 20px 0 40px;
+    
+}
+
+.about-des.height{
+    margin: 0 0 25px;
+}
+
+.our-best{
+    background:url(assets/bgs/our\ best\ bg.jpg);
+    padding: 80px 0;
+}
+
+.best-title{
+    text-align: center;
+    margin: 0 0 39px;
+}
+
+.best-con{
+    display: flex;
+    justify-content: center;
+    gap: 71px;
+}
+
+.best-card{
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffffa4;
+    padding: 22px 33px 23px;
+    gap: 3px;
+    border-radius: 6px;
+}
+
+.card-price{
+    text-align: right;
+    font-weight: bold;
+}
+
+.con-icon{
+    position: relative;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.con-icon::after{
+    content: "";
+    width: 60px;
+    height: 1px;
+    background-color: white;
+    position: absolute;
+    top: 35%;
+    left: 100%;
+    margin-left: 25px;
+}
+
+.con-icon::before{
+    content: "";
+    width: 60px;
+    height: 1px;
+    background-color: white;
+    position: absolute;
+    top: 35%;
+    right: 100%;
+    margin-right: 25px;
+}
+
+.con-icon.black::after,.con-icon.black::before{
+    background-color: black;
+}
+
+.addition-section{
+    padding: 52px 0 0;
+}
+
+.addition-title{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+/* ========================= */
+/* Tablet */
+/* ========================= */
+@media (max-width: 992px) {
+
+    .header-top{
+        left: 50%;
+        transform: translateX(-50%);
+        gap: 25px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .best-con{
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .addition-title{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .about-us{
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+/* ========================= */
+/* Mobile */
+/* ========================= */
+@media (max-width: 768px) {
+
+    .header{
+        height: auto;
+        min-height: 100vh;
+        padding: 120px 20px 60px;
+    }
+
+    .header-top{
+        top: 25px;
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    .header-top-icon{
+        display: none;
+    }
+
+    .header-title{
+        font-size: 32px;
+    }
+
+    .header-des{
+        font-size: 18px;
+    }
+
+    .best-con{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .best-card{
+        width: 280px;
+    }
+
+    .con-icon::before,
+    .con-icon::after{
+        width: 40px;
+        margin: 0 15px;
+    }
+}
+
+/* ========================= */
+/* Small Mobile */
+/* ========================= */
+@media (max-width: 480px) {
+
+    .header-title{
+        font-size: 26px;
+    }
+
+    .header-des{
+        font-size: 16px;
+    }
+
+    .header-button{
+        padding: 8px 25px;
+    }
+
+    .about-title,
+    .best-title{
+        font-size: 22px;
+    }
+
+    .about-us{
+        max-width: 100%;
+        padding: 60px 15px;
+    }
+
+    .best-card{
+        width: calc(100% - 30px);
+        max-width: 280px;
+    }
+
+    .header-top{
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    .con-icon::before,
+    .con-icon::after{
+        display: none;
+    }
+}

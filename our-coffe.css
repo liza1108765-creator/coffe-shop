@@ -1,0 +1,461 @@
+body {
+    margin: 0;
+    font-family: "Merienda", cursive;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    height: 280px;
+    background: url("assets/bgs/Second\ bg.jpg") center/cover no-repeat;
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+}
+.addition-title p a {
+    color: #000000 ;
+
+}
+
+.header-top {
+    position: absolute;
+    top: 52px;
+    left: 150px;
+    display: flex;
+    gap: 40px;
+}
+
+.header-top-icon {
+    position: absolute;
+    top: -20px;
+    left: -35px;
+}
+
+.our-beans-con {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    padding: 70px 0 60px;
+}
+
+.our-beans-wrapper {
+    width: 346px;
+    text-align: center;
+
+    p {
+        font-size: 14px;
+    }
+}
+
+.our-beans-h2 {
+    margin-bottom: 20px;
+
+}
+
+.our-beans-p1 {
+    margin: 25px 0 10px;
+}
+
+.con-icon {
+    position: relative;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.con-icon::after {
+    content: "";
+    width: 60px;
+    height: 1px;
+    background-color: white;
+    position: absolute;
+    top: 35%;
+    left: 100%;
+    margin-left: 25px;
+}
+
+.con-icon::before {
+    content: "";
+    width: 60px;
+    height: 1px;
+    background-color: white;
+    position: absolute;
+    top: 35%;
+    right: 100%;
+    margin-right: 25px;
+}
+
+.con-icon.black::after,
+.con-icon.black::before {
+    background-color: black;
+}
+
+.filter-con {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 83px;
+}
+
+.search-panel {
+    display: flex;
+    gap: 19px;
+    align-items: center;
+}
+
+.filters {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.filter {
+    padding: 7px 20px;
+    align-items: center;
+    box-shadow: 0 0 20px #00000052;
+}
+
+.search-panel-input {
+    box-shadow: 0 0 20px #00000052;
+    border: none;
+    padding: 6px 37px;
+    border-radius: 5px;
+    width: 100px;
+}
+
+.filter-dis {
+    margin-right: 35px;
+}
+
+.hr {
+    width: 240px;
+    height: 1px;
+    background-color: black;
+    border: none;
+    margin: 0 auto 60px;
+}
+
+.cards-section {
+    display: flex;
+    margin: 60px auto;
+    max-width: 1000px;
+    width: 100%;
+    gap: 70px;
+    flex-wrap: wrap;
+}
+
+.card-tittle {
+    font-weight: normal;
+}
+
+.card {
+    box-shadow: 0 0 20px #00000052;
+    padding: 37px 27px 22px;
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.card p {
+    width: 100%;
+    text-align: end;
+}
+
+.card-price {
+    font-weight: bold;
+}
+
+.con-icon.black::after,
+.con-icon.black::before {
+    background-color: black;
+}
+
+.addition-section {
+    padding: 52px 0 0;
+}
+
+.addition-title {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   LAPTOPS
+========================= */
+@media (max-width: 1200px) {
+
+    .cards-section {
+        max-width: 800px;
+        justify-content: center;
+        gap: 40px;
+    }
+
+    .header-top {
+        left: 80px;
+    }
+
+    .our-beans-con {
+        gap: 50px;
+        padding-inline: 30px;
+    }
+
+}
+
+/* =========================
+   TABLETS
+========================= */
+@media (max-width: 992px) {
+
+    .header-top {
+        left: 50%;
+        transform: translateX(-50%);
+        gap: 25px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .our-beans-con {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+        padding: 60px 20px;
+    }
+
+    .our-beans-wrapper {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .filter-con {
+        flex-direction: column;
+        gap: 30px;
+        padding: 0 20px;
+    }
+
+    .cards-section {
+        justify-content: center;
+        gap: 30px;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+
+    .addition-title {
+        gap: 20px;
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+}
+
+/* =========================
+   LARGE PHONES
+========================= */
+@media (max-width: 768px) {
+
+    .header {
+        height: 220px;
+    }
+
+    .header-top {
+        top: 30px;
+        gap: 20px;
+        font-size: 14px;
+    }
+
+    .header-top-icon {
+        width: 28px;
+        left: -30px;
+    }
+
+    .our-beans-con img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .our-beans-wrapper {
+        width: 100%;
+    }
+
+    .our-beans-wrapper p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .filter-con {
+        gap: 25px;
+    }
+
+    .search-panel {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .search-panel-input {
+        width: 220px;
+        text-align: center;
+    }
+
+    .filters {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .filter-dis {
+        width: 100%;
+        margin-right: 0;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .cards-section {
+        margin: 40px auto;
+    }
+
+    .card {
+        width: 280px;
+    }
+
+    .card img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .addition-title {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 576px) {
+
+    .header {
+        height: 180px;
+    }
+
+    .header-top {
+        width: 100%;
+        top: 20px;
+        gap: 15px;
+        font-size: 13px;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+
+    .header-top-icon {
+        display: none;
+    }
+
+    .our-beans-con {
+        padding: 40px 15px;
+        gap: 30px;
+    }
+
+    .our-beans-wrapper {
+        max-width: 100%;
+    }
+
+    .our-beans-h2 {
+        font-size: 26px;
+    }
+
+    .con-icon::before,
+    .con-icon::after {
+        width: 35px;
+        margin: 0 10px;
+    }
+
+    .search-panel {
+        width: 100%;
+    }
+
+    .search-panel-input {
+        width: 100%;
+        max-width: 260px;
+        box-sizing: border-box;
+    }
+
+    .filters {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .filter {
+        padding: 8px 15px;
+        font-size: 13px;
+    }
+
+    .hr {
+        width: 85%;
+        margin-bottom: 40px;
+    }
+
+    .cards-section {
+        gap: 20px;
+        padding: 0 15px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 320px;
+        padding: 25px 15px;
+    }
+
+    .card-tittle {
+        text-align: center;
+    }
+
+    .addition-section {
+        padding-top: 40px;
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+@media (max-width: 380px) {
+
+    .header-top {
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    .our-beans-h2 {
+        font-size: 22px;
+    }
+
+    .filter {
+        width: 100%;
+        text-align: center;
+    }
+
+    .search-panel-input {
+        max-width: 100%;
+    }
+
+    .card {
+        max-width: 100%;
+    }
+
+    .con-icon::before,
+    .con-icon::after {
+        display: none;
+    }
+
+}

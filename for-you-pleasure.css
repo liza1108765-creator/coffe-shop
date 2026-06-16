@@ -1,0 +1,368 @@
+body{
+    margin: 0;
+    font-family: "Merienda", cursive;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.header{
+    height: 280px;
+    background: url("assets/bgs/Third\ bg.png") center/cover no-repeat;
+    position: relative;
+}
+
+a{
+    color: #ffffff;
+    text-decoration: none;
+}
+.addition-title p a {
+    color: #000000 ;
+
+}
+
+.header-top{
+    position: absolute;
+    top: 52px;
+    left: 150px;
+    display: flex;
+    gap: 40px;
+}
+
+.header-top-icon{
+    position: absolute;
+    top: -20px;
+    left: -35px;
+}
+
+.header::after{
+    content: "For your pleasure";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #ffffff;
+    font-size: 40px;
+    font-weight: 400;
+}
+
+.our-beans-con{
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    padding: 70px 0 60px;
+}
+
+.our-beans-wrapper{
+    width: 346px;
+    text-align: center;
+    p{
+        font-size: 14px;
+    }
+}
+
+.our-beans-h2{
+    margin-bottom: 20px;
+
+}
+
+.our-beans-p1{
+    margin: 25px 0 10px;
+}
+
+.con-icon{
+    position: relative;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.con-icon::after{
+    content: "";
+    width: 60px;
+    height: 1px;
+    background-color: white;
+    position: absolute;
+    top: 35%;
+    left: 100%;
+    margin-left: 25px;
+}
+
+.con-icon::before{
+    content: "";
+    width: 60px;
+    height: 1px;
+    background-color: white;
+    position: absolute;
+    top: 35%;
+    right: 100%;
+    margin-right: 25px;
+}
+
+.con-icon.black::after,.con-icon.black::before{
+    background-color: black;
+}
+
+.hr{
+    width: 240px;
+    height: 1px;
+    background-color: black;
+    border: none;
+    margin: 0 auto 60px;
+}
+
+.cards-section{
+    display: flex; 
+    margin: 60px auto;
+    max-width: 1000px;
+    width: 100%;
+    gap: 70px;
+    flex-wrap: wrap;
+}
+
+.card-tittle{
+    font-weight: normal;
+}
+
+.card{
+    box-shadow: 0 0 20px #00000052;
+    padding: 37px 27px 22px;
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.card p{
+    width: 100%;
+    text-align: end;
+}
+
+.card-price{
+    font-weight: bold;
+}
+
+.con-icon.black::after,.con-icon.black::before{
+    background-color: black;
+}
+
+.addition-section{
+    padding: 52px 0 0;
+}
+
+.addition-title{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   GLOBAL
+========================= */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Merienda", cursive;
+    overflow-x: hidden;
+    min-width: 320px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* =========================
+   CARDS SECTION
+========================= */
+
+.cards-section {
+    width: min(1000px, 100%);
+    margin: 60px auto;
+    padding: 0 20px;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    justify-items: center;
+}
+
+.card {
+    width: 100%;
+    max-width: 280px;
+}
+
+/* =========================
+   LARGE SCREENS
+========================= */
+
+@media (min-width: 1440px) {
+    .cards-section {
+        max-width: 1400px;
+        gap: 50px;
+    }
+}
+
+/* =========================
+   TABLETS
+========================= */
+
+@media (max-width: 1024px) {
+
+    .header-top {
+        left: 40px;
+    }
+
+    .our-beans-con {
+        gap: 40px;
+        padding: 50px 20px;
+    }
+
+    .cards-section {
+        gap: 30px;
+    }
+}
+
+/* =========================
+   SMALL TABLETS
+========================= */
+
+@media (max-width: 768px) {
+
+    .header {
+        height: 220px;
+    }
+
+    .header::after {
+        font-size: clamp(24px, 4vw, 32px);
+        text-align: center;
+        width: 90%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .header-top {
+        position: static;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 25px 15px;
+    }
+
+    .header-top-icon {
+        position: static;
+    }
+
+    .our-beans-con {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        padding: 40px 20px;
+    }
+
+    .our-beans-wrapper {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .addition-title {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .cards-section {
+        margin: 40px auto;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    .header {
+        height: 180px;
+    }
+
+    .header::after {
+        font-size: clamp(20px, 5vw, 24px);
+        padding: 0 10px;
+    }
+
+    .our-beans-h2 {
+        font-size: clamp(20px, 5vw, 24px);
+        text-align: center;
+    }
+
+    .card {
+        max-width: 100%;
+    }
+
+    .cards-section {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 0 15px;
+    }
+
+    .con-icon::before,
+    .con-icon::after {
+        width: 30px;
+        margin: 0 8px;
+    }
+
+    .hr {
+        width: 80%;
+    }
+}
+
+/* =========================
+   EXTRA SMALL DEVICES
+========================= */
+
+@media (max-width: 360px) {
+
+    .header {
+        height: 160px;
+    }
+
+    .header::after {
+        font-size: 18px;
+    }
+
+    .cards-section {
+        padding: 0 10px;
+    }
+
+    .our-beans-con {
+        padding: 30px 15px;
+    }
+} 
+
+@media (max-width: 393px){
+    .header::after{
+        display: none;
+    }
+}
